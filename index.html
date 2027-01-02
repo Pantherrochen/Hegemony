@@ -241,6 +241,13 @@ body.modal-open{overflow:hidden}
 footer{max-width:60ch;margin:24px auto 0;padding:0;border:0;text-align:center;color:var(--mut);font:400 12px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:normal}
 footer p{max-width:none;margin:0 0 6px;font-size:inherit}
 footer a{color:inherit}
+footer summary{display:inline-block;padding:8px 10px;border:1px solid currentColor;border-radius:6px;background:none;color:inherit;font:inherit;letter-spacing:normal;text-transform:none;list-style:none;cursor:pointer}
+footer summary::-webkit-details-marker{display:none}
+footer summary::before,footer summary::after{content:none}
+footer summary:hover{text-decoration:underline}
+footer summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+footer details{margin:0;padding:0;border:0;background:none;box-shadow:none}
+footer details[open] summary{margin:0 0 12px}
 .credit a{color:#0a5f9c}
 
 @media (max-width:820px){
@@ -317,9 +324,12 @@ footer a{color:inherit}
   </main>
 
   <footer>
-    <p>Hegemony Helfer, erstellt von Pantherrochen. Privates, nicht kommerzielles Fanprojekt ohne Werbung und Einnahmen. Kein offizielles Produkt und keine Verbindung zum Verlag.</p>
-    <p>Die Rechte an Spiel, Namen und Abbildungen liegen bei Hegemonic Project Limited, Giant Roc und den jeweiligen Urhebern. Eine Verletzung von Rechten ist nicht beabsichtigt. Rechteinhaber können sich unter <a href="https://github.com/Pantherrochen">github.com/Pantherrochen</a> melden, beanstandete Inhalte werden umgehend entfernt. Die Bilder stammen aus der Hegemony-Anleitung.</p>
-    <p>Inhalte nach der deutschen Anleitung v1.7 und der inoffiziellen FAQ 1.1, im Zweifel gilt die Anleitung. Steuerlogik nach <a href="https://github.com/yvo-niedrich/hegemony-taxes" target="_blank" rel="noopener">hegemony-taxes</a> von Yvo Niedrich (MIT-Lizenz).</p>
+    <details ontoggle="if(this.open)this.scrollIntoView({block:'end',behavior:'smooth'})">
+      <summary>Hinweise zu Ersteller und Rechtehinweisen</summary>
+      <p>Hegemony Helfer, erstellt von Pantherrochen. Privates, nicht kommerzielles Fanprojekt ohne Werbung und Einnahmen. Kein offizielles Produkt und keine Verbindung zum Verlag.</p>
+      <p>Die Rechte an Spiel, Namen und Abbildungen liegen bei Hegemonic Project Limited, Giant Roc und den jeweiligen Urhebern. Eine Verletzung von Rechten ist nicht beabsichtigt. Rechteinhaber können sich unter <a href="https://github.com/Pantherrochen">github.com/Pantherrochen</a> melden, beanstandete Inhalte werden umgehend entfernt. Die Bilder stammen aus der Hegemony-Anleitung.</p>
+      <p>Inhalte nach der deutschen Anleitung v1.7 und der inoffiziellen FAQ 1.1, im Zweifel gilt die Anleitung. Steuerlogik nach <a href="https://github.com/yvo-niedrich/hegemony-taxes" target="_blank" rel="noopener">hegemony-taxes</a> von Yvo Niedrich (MIT-Lizenz).</p>
+    </details>
   </footer>
 </div>
 
